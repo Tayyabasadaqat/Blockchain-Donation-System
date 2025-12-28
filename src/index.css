@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.donation-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.donation-form input,
+.donation-form select {
+  padding: 8px;
+  font-size: 15px;
+}
+
+.donation-form button {
+  padding: 8px 16px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.donation-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.donation-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.admin-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background-color: #2c3e50;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.admin-logo {
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+.sidebar-buttons {
+  flex-grow: 1; /* takes remaining space */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-sidebar button {
+  background: #34495e;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.admin-sidebar button:hover {
+  background: #3d566e;
+}
+
+.logout-btn {
+  margin-top: auto; /* pushes button to bottom */
+  background: #e74c3c;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+.admin-content {
+  flex-grow: 1;
+  padding: 20px;
+  background: #ecf0f1;
+  overflow-y: auto;
+}
+.back-btn {
+  background: #bdc3c7;
+  border: none;
+  padding: 8px 12px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+
+.back-btn:hover {
+  background: #95a5a6;
+}
+.admin-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background-color: #2c3e50;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.admin-logo {
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+.sidebar-buttons {
+  flex-grow: 1; /* takes remaining space */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-sidebar button {
+  background: #34495e;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.admin-sidebar button:hover {
+  background: #3d566e;
+}
+
+.sidebar-bottom-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto; /* push to bottom */
+}
+
+.logout-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+.back-btn {
+  background: #95a5a6;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #7f8c8d;
+}
+
+.admin-content {
+  flex-grow: 1;
+  padding: 20px;
+  background: #ecf0f1;
+  overflow-y: auto;
+}
+
+.users-management table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+
+.total-donation-box {
+  background: #eef6ff;
+  border-left: 6px solid #1e90ff;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.total-amount {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e90ff;
+  margin-top: 6px;
+}
+.users-management th {
+  background-color: #1e3a8a; /* darker blue for better contrast */
+  color: #f1f5f9; /* light text color */
+  font-weight: bold;
+  text-align: left;
+  padding: 12px;
+}
+
+.users-management tr:nth-child(even) {
+  background-color: #f2f2f2; /* keep the same for striped rows */
+}
+
+.users-management tr:hover {
+  background-color: #dbeafe; /* subtle hover effect */
+}
+.admin-content table th {
+  background-color: #1e3a8a !important; /* dark blue for contrast */
+  color: #f1f5f9 !important;           /* light text */
+  font-weight: bold;
+  text-align: left;
+  padding: 12px;
+}
+
+.admin-content table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.admin-content table tr:hover {
+  background-color: #dbeafe;
+}
